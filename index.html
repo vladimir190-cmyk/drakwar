@@ -11,6 +11,29 @@
     </script>
     <!-- End Google Tag Manager -->
 
+    <!-- Google Analytics GA4 (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XHF6ND63R3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XHF6ND63R3');
+    </script>
+    <!-- End Google Analytics GA4 -->
+
+    <!-- Open Graph / Sociálne siete -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://sites.google.com/view/drakwar-severna-ozvena"/>
+    <meta property="og:title" content="Severná Ozvena · vikingské tričká a hudba DRAKWAR™"/>
+    <meta property="og:description" content="Súkromný predaj umeleckého projektu DRAKWAR™: vikingské tričká s runovými motívmi, severské hudobné ságy a filmové príbehy."/>
+    <meta property="og:image" content="https://assets.macaly-user-data.dev/d3r189217dwdjaf3ngrd2zk2/tsz7ylo81k9h1oenve2p28ak/mjO4UhNdSOcYtxkOAGwcL/generated-LJwmxPg6.png"/>
+
+    <!-- Twitter / X náhľad -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Severná Ozvena · vikingské tričká a hudba DRAKWAR™"/>
+    <meta name="twitter:description" content="Súkromný predaj umeleckého projektu DRAKWAR™: vikingské tričká s runovými motívmi, severské hudobné ságy a filmové príbehy."/>
+    <meta name="twitter:image" content="https://assets.macaly-user-data.dev/d3r189217dwdjaf3ngrd2zk2/tsz7ylo81k9h1oenve2p28ak/mjO4UhNdSOcYtxkOAGwcL/generated-LJwmxPg6.png"/>
+
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <title>Severná Ozvena · vikingské tričká a hudba DRAKWAR™</title>
@@ -103,6 +126,15 @@
 </head>
 <body class="min-h-screen text-slate-100 antialiased selection:bg-amber-600 selection:text-white relative">
 
+    <!-- Kvantový Lockdown Overlay -->
+    <div id="crovoLockdown" style="display:none;position:fixed;inset:0;z-index:99999;background:#010409;color:#fbbf24;font-family:'Cinzel',serif;align-items:center;justify-content:center;text-align:center;padding:24px;">
+        <div>
+            <h2 style="font-size:2rem;margin-bottom:12px;letter-spacing:0.15em;">⚠️ DRAKWAR™ LOCKDOWN</h2>
+            <p style="font-family:'Inter',sans-serif;color:#cbd5e1;font-size:0.95rem;">Detekovaný pokus o otvorenie vývojárskych nástrojov alebo ladenie. Relácia bola zablokovaná.</p>
+        </div>
+    </div>
+
+
     <!-- 3D Futuristické Mýtické Pozadie -->
     <canvas id="mythicCanvas"></canvas>
 
@@ -117,7 +149,7 @@
             <a href="#hudba" class="hover:text-amber-400 transition-colors">Hudba</a>
             <a href="#kovacna" class="hover:text-amber-400 transition-colors">V kováčni</a>
         </nav>
-        <button onclick="openModal('Všeobecný záujem')" class="viking-btn px-5 py-2.5 rounded-lg text-white font-bold uppercase tracking-wider text-xs flex items-center gap-2">
+        <button onclick="_0xcrovoOpenModal('Všeobecný záujem')" class="viking-btn px-5 py-2.5 rounded-lg text-white font-bold uppercase tracking-wider text-xs flex items-center gap-2">
             <span>KONTAKT</span>
             <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
         </button>
@@ -171,7 +203,7 @@
                 <div>
                     <h3 class="font-bold text-lg text-slate-100">LEAD OR BE FORGOTTEN</h3>
                     <p class="text-slate-400 text-xs mb-4">čierne tričko · DRAKWAR™ · motív č. 1</p>
-                    <button onclick="openModal('Tričko: LEAD OR BE FORGOTTEN (Motív č. 1)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Tričko: LEAD OR BE FORGOTTEN (Motív č. 1)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
@@ -187,7 +219,7 @@
                 <div>
                     <h3 class="font-bold text-lg text-slate-100">UNLEASH YOUR SPIRIT</h3>
                     <p class="text-slate-400 text-xs mb-4">čierne tričko · DRAKWAR™ · motív č. 2</p>
-                    <button onclick="openModal('Tričko: UNLEASH YOUR SPIRIT (Motív č. 2)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Tričko: UNLEASH YOUR SPIRIT (Motív č. 2)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
@@ -203,7 +235,7 @@
                 <div>
                     <h3 class="font-bold text-lg text-slate-100">ODIN</h3>
                     <p class="text-slate-400 text-xs mb-4">čierne tričko · DRAKWAR™ · motív č. 3</p>
-                    <button onclick="openModal('Tričko: ODIN (Motív č. 3)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Tričko: ODIN (Motív č. 3)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
@@ -219,7 +251,7 @@
                 <div>
                     <h3 class="font-bold text-lg text-slate-100">VALKNUT</h3>
                     <p class="text-slate-400 text-xs mb-4">čierne tričko · DRAKWAR™ · motív č. 4</p>
-                    <button onclick="openModal('Tričko: VALKNUT (Motív č. 4)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Tričko: VALKNUT (Motív č. 4)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
@@ -235,7 +267,7 @@
                 <div>
                     <h3 class="font-bold text-lg text-slate-100">VLCI VIKINGOV</h3>
                     <p class="text-slate-400 text-xs mb-4">čierne tričko · DRAKWAR™ · motív č. 5</p>
-                    <button onclick="openModal('Tričko: VLCI VIKINGOV (Motív č. 5)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Tričko: VLCI VIKINGOV (Motív č. 5)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
@@ -251,7 +283,7 @@
                 <div>
                     <h3 class="font-bold text-lg text-slate-100">VIKING</h3>
                     <p class="text-slate-400 text-xs mb-4">čierne tričko · DRAKWAR™ · motív č. 6</p>
-                    <button onclick="openModal('Tričko: VIKING (Motív č. 6)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Tričko: VIKING (Motív č. 6)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
@@ -267,7 +299,7 @@
                 <div>
                     <h3 class="font-bold text-lg text-slate-100">BERSERKER</h3>
                     <p class="text-slate-400 text-xs mb-4">čierne tričko · DRAKWAR™ · motív č. 7</p>
-                    <button onclick="openModal('Tričko: BERSERKER (Motív č. 7)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Tričko: BERSERKER (Motív č. 7)')" class="w-full viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                         <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                     </button>
@@ -288,7 +320,7 @@
             <!-- Skladba 1 -->
             <div class="glass-panel glass-panel-hover rounded-2xl overflow-hidden p-4 tilt-card transition-all">
                 <div class="relative aspect-video w-full rounded-xl overflow-hidden mb-4 bg-slate-900 group cursor-pointer" onclick="window.open('https://www.youtube.com/watch?v=OLtsrhOR0Zs', '_blank')">
-                    <img src="https://img.youtube.com/vi/OLtsrhOR0Zs/hqdefault.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100" alt="Viking Berserker Beat">
+                    <img src="https://img.youtube.com/vi/OLtsrhOR0Zs/hqdefault.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100" alt="Moja malá Lejdy">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-center justify-center">
                         <div class="w-16 h-16 rounded-full bg-amber-500/90 text-slate-950 flex items-center justify-center shadow-lg shadow-amber-500/50 group-hover:scale-110 transition-transform">
                             <i data-lucide="play" class="w-8 h-8 fill-current ml-1"></i>
@@ -296,14 +328,14 @@
                     </div>
                     <span class="absolute bottom-3 right-3 bg-black/80 text-amber-400 text-xs px-2 py-1 rounded font-mono font-bold">YouTube</span>
                 </div>
-                <h3 class="font-bold text-xl text-slate-100">Viking Berserker Beat</h3>
+                <h3 class="font-bold text-xl text-slate-100">Moja malá Lejdy</h3>
                 <p class="text-slate-400 text-xs mb-4">Viking Drums & Northern Battle Saga</p>
                 <div class="flex gap-2">
                     <a href="https://www.youtube.com/watch?v=OLtsrhOR0Zs" target="_blank" class="flex-1 glass-panel py-3 rounded-lg text-amber-400 hover:text-amber-300 font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2 transition">
                         <i data-lucide="youtube" class="w-4 h-4"></i>
                         <span>PREHRAŤ</span>
                     </a>
-                    <button onclick="openModal('Skladba: Viking Berserker Beat')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Skladba: Moja malá Lejdy')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                     </button>
                 </div>
@@ -327,7 +359,7 @@
                         <i data-lucide="youtube" class="w-4 h-4"></i>
                         <span>PREHRAŤ</span>
                     </a>
-                    <button onclick="openModal('Skladba: Beyond the Stone Shore')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Skladba: Beyond the Stone Shore')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                     </button>
                 </div>
@@ -351,7 +383,7 @@
                         <i data-lucide="youtube" class="w-4 h-4"></i>
                         <span>PREHRAŤ</span>
                     </a>
-                    <button onclick="openModal('Skladba: Valhöll Kallar')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Skladba: Valhöll Kallar')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                     </button>
                 </div>
@@ -375,7 +407,7 @@
                         <i data-lucide="youtube" class="w-4 h-4"></i>
                         <span>PREHRAŤ</span>
                     </a>
-                    <button onclick="openModal('Skladba: Sinir Hafs og Storms')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Skladba: Sinir Hafs og Storms')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                     </button>
                 </div>
@@ -399,7 +431,7 @@
                         <i data-lucide="youtube" class="w-4 h-4"></i>
                         <span>PREHRAŤ</span>
                     </a>
-                    <button onclick="openModal('Skladba: Óðinn Horfir Yfir Oss')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
+                    <button onclick="_0xcrovoOpenModal('Skladba: Óðinn Horfir Yfir Oss')" class="flex-1 viking-btn py-3 rounded-lg text-white font-bold text-xs tracking-wider uppercase flex items-center justify-center gap-2">
                         <span>MÁM ZÁUJEM</span>
                     </button>
                 </div>
@@ -428,7 +460,7 @@
     <!-- Modal pre Dohodnutie Záujmu -->
     <div id="inquiryModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
         <div class="glass-panel max-w-lg w-full rounded-2xl p-6 relative border border-amber-500/40 shadow-2xl">
-            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
+            <button onclick="_0xcrovoCloseModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
                 <i data-lucide="x" class="w-6 h-6"></i>
             </button>
             <h3 id="modalTitle" class="text-2xl font-bold text-amber-400 mb-2">MÁM ZÁUJEM</h3>
@@ -467,11 +499,11 @@
                 </div>
 
                 <div class="flex flex-col gap-3 pt-2">
-                    <button type="button" onclick="sendEmail()" class="viking-btn w-full py-3.5 rounded-xl font-bold uppercase text-xs tracking-wider flex items-center justify-center gap-2">
+                    <button type="button" onclick="_0xcrovoSendEmail()" class="viking-btn w-full py-3.5 rounded-xl font-bold uppercase text-xs tracking-wider flex items-center justify-center gap-2">
                         <i data-lucide="mail" class="w-4 h-4"></i>
                         <span>ODOSLAŤ E-MAILOM (biznisfin@centrum.sk)</span>
                     </button>
-                    <button type="button" onclick="copyMessage()" class="glass-panel w-full py-3.5 rounded-xl text-slate-200 hover:text-white font-bold uppercase text-xs tracking-wider flex items-center justify-center gap-2">
+                    <button type="button" onclick="_0xcrovoCopyMessage()" class="glass-panel w-full py-3.5 rounded-xl text-slate-200 hover:text-white font-bold uppercase text-xs tracking-wider flex items-center justify-center gap-2">
                         <i data-lucide="copy" class="w-4 h-4 text-amber-400"></i>
                         <span>SKOPÍROVAŤ SPRÁVU</span>
                     </button>
@@ -482,47 +514,100 @@
 
     <!-- Skripty (Futuristické 3D Canvas animácie a interakcie s myšou) -->
     <script>
+        /* ============================================================
+           OCHRANA PROTI F12, SKRATKÁM, KONTEXTOVÉMU MENU A DEBUGGERU
+           ============================================================ */
+        (function() {
+            const _0xcrovoTriggerLock = () => {
+                const _0xcrovoBox = document.getElementById('crovoLockdown');
+                if (_0xcrovoBox) {
+                    _0xcrovoBox.style.display = 'flex';
+                }
+            };
+
+            window.addEventListener('keydown', function(_0xcrovoEv) {
+                const _0xcrovoKey = _0xcrovoEv.keyCode || _0xcrovoEv.which;
+                const _0xcrovoCtrlShift = _0xcrovoEv.ctrlKey && _0xcrovoEv.shiftKey && (_0xcrovoKey === 73 || _0xcrovoKey === 74 || _0xcrovoKey === 67);
+                const _0xcrovoCtrlShortcut = _0xcrovoEv.ctrlKey && (_0xcrovoKey === 85);
+                if (_0xcrovoKey === 123 || _0xcrovoCtrlShift || _0xcrovoCtrlShortcut) {
+                    _0xcrovoEv.preventDefault();
+                    _0xcrovoEv.stopPropagation();
+                    _0xcrovoTriggerLock();
+                    return false;
+                }
+            }, true);
+
+            document.addEventListener('contextmenu', function(_0xcrovoEv) {
+                _0xcrovoEv.preventDefault();
+                return false;
+            }, true);
+
+            setInterval(function() {
+                const _0xcrovoT0 = new Date().getTime();
+                debugger;
+                const _0xcrovoT1 = new Date().getTime();
+                const _0xcrovoDevOpen = (window.outerWidth - window.innerWidth > 160) || (window.outerHeight - window.innerHeight > 160);
+                if ((_0xcrovoT1 - _0xcrovoT0 > 100) || _0xcrovoDevOpen) {
+                    _0xcrovoTriggerLock();
+                    document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;height:100vh;background:#010409;color:#fbbf24;font-family:sans-serif;text-align:center;padding:20px;"><div><h1 style="font-size:1.8rem;margin-bottom:8px;">⚠️ DRAKWAR™ SECURITY LOCKDOWN</h1><p>Detekované ladenie alebo vývojárske nástroje.</p></div></div>';
+                    window.location.href = "about:blank";
+                }
+            }, 900);
+        })();
+
+
         lucide.createIcons();
 
-        function openModal(itemName) {
+        function _0xcrovoOpenModal(itemName) {
             document.getElementById('selectedItem').value = itemName;
             document.getElementById('displayItem').value = itemName;
             document.getElementById('inquiryModal').classList.remove('hidden');
         }
 
-        function closeModal() {
+        function _0xcrovoCloseModal() {
             document.getElementById('inquiryModal').classList.add('hidden');
         }
 
-        function sendEmail() {
+        function _0xcrovoSendEmail() {
             const item = document.getElementById('selectedItem').value;
             const size = document.getElementById('itemSize').value;
             const delivery = document.getElementById('deliveryOption').value;
             const note = document.getElementById('userNote').value;
             
             const subject = encodeURIComponent("Záujem o DRAKWAR: " + item);
-            const body = encodeURIComponent(`Dobrý deň,\n\nmám záujem o: ${item}\nVeľkosť/Špecifikácia: ${size}\nDoručenie: ${delivery}\nPoznámka: ${note}\n\nS pozdravom`);
+            const body = encodeURIComponent(`Dobrý deň,
+
+mám záujem o: ${item}
+Veľkosť/Špecifikácia: ${size}
+Doručenie: ${delivery}
+Poznámka: ${note}
+
+S pozdravom`);
             
             window.location.href = `mailto:biznisfin@centrum.sk?subject=${subject}&body=${body}`;
         }
 
-        function copyMessage() {
+        function _0xcrovoCopyMessage() {
             const item = document.getElementById('selectedItem').value;
             const size = document.getElementById('itemSize').value;
             const delivery = document.getElementById('deliveryOption').value;
             const note = document.getElementById('userNote').value;
 
-            const text = `Ahoj, mám záujem o DRAKWAR tvorbu:\nPoložka: ${item}\nVeľkosť: ${size}\nDoručenie: ${delivery}\nPoznámka: ${note}`;
+            const text = `Ahoj, mám záujem o DRAKWAR tvorbu:
+Položka: ${item}
+Veľkosť: ${size}
+Doručenie: ${delivery}
+Poznámka: ${note}`;
             navigator.clipboard.writeText(text);
             alert("Správa bola skopírovaná!");
         }
 
         /* Sledovanie pozície myši pre interaktívne efekty */
-        let mouseX = window.innerWidth / 2;
-        let mouseY = window.innerHeight / 2;
+        let _0xcrovoMouseX = window.innerWidth / 2;
+        let _0xcrovoMouseY = window.innerHeight / 2;
         window.addEventListener('mousemove', (e) => {
-            mouseX = e.clientX;
-            mouseY = e.clientY;
+            _0xcrovoMouseX = e.clientX;
+            _0xcrovoMouseY = e.clientY;
         });
 
         /* 3D Tilt Effect Pre Karty */
@@ -551,7 +636,7 @@
 
         let width = 0, height = 0, dpr = 1;
 
-        function resizeCanvas() {
+        function _0xcrovoResizeCanvas() {
             dpr = Math.min(window.devicePixelRatio || 1, 2);
             width = window.innerWidth;
             height = window.innerHeight;
@@ -559,19 +644,19 @@
             canvas.height = height * dpr;
             ctx.scale(dpr, dpr);
         }
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
+        window.addEventListener('resize', _0xcrovoResizeCanvas);
+        _0xcrovoResizeCanvas();
 
         let time = 0;
 
         // 1. Interaktívna 3D Perspektívna Mriežka reagujúca na myš
-        function drawCyberGrid() {
+        function _0xcrovoDrawCyberGrid() {
             ctx.save();
             ctx.strokeStyle = 'rgba(245, 158, 11, 0.12)';
             ctx.lineWidth = 1.2;
             
             const horizon = height * 0.55;
-            const mouseOffsetX = (mouseX - width / 2) * 0.05;
+            const mouseOffsetX = (_0xcrovoMouseX - width / 2) * 0.05;
 
             for (let x = -width; x < width * 2; x += 70) {
                 ctx.beginPath();
@@ -583,7 +668,7 @@
         }
 
         // 2. Intenzívna Aurora s Valhalla Glow
-        function drawValhallaAurora() {
+        function _0xcrovoDrawValhallaAurora() {
             time += 0.009;
 
             const bgGrad = ctx.createLinearGradient(0, 0, 0, height);
@@ -630,7 +715,7 @@
         }
 
         // 3. Mýtické krkavce (Hugin & Munin)
-        class Raven {
+        class _0xcrovoRaven {
             constructor() {
                 this.reset();
             }
@@ -666,8 +751,8 @@
         }
 
         // 4. 3D Vznášajúce sa Runy budúcnosti
-        const runesList = ['ᚠ','ᚢ','ᚦ','ᚨ','ᚱ','ᚲ','ᚷ','ᚹ','ᚺ','ᚾ','ᛁ','ᛃ','ᛇ','ᛈ','ᛉ','ᛋ','ᛏ','ᛒ','ᛖ','ᛗ','ᛚ','ᛝ','ᛟ','ᛞ'];
-        class RuneParticle {
+        const _0xcrovoRunesList = ['ᚠ','ᚢ','ᚦ','ᚨ','ᚱ','ᚲ','ᚷ','ᚹ','ᚺ','ᚾ','ᛁ','ᛃ','ᛇ','ᛈ','ᛉ','ᛋ','ᛏ','ᛒ','ᛖ','ᛗ','ᛚ','ᛝ','ᛟ','ᛞ'];
+        class _0xcrovoRuneParticle {
             constructor() {
                 this.reset();
             }
@@ -676,7 +761,7 @@
                 this.y = height + 70;
                 this.z = Math.random() * 3.0 + 1.0;
                 this.size = (Math.random() * 22 + 18) * this.z;
-                this.rune = runesList[Math.floor(Math.random() * runesList.length)];
+                this.rune = _0xcrovoRunesList[Math.floor(Math.random() * _0xcrovoRunesList.length)];
                 this.speedY = -(Math.random() * 0.9 + 0.5) * this.z;
                 this.speedX = (Math.random() - 0.5) * 0.5;
                 this.opacity = (Math.random() * 0.7 + 0.3) / (3.5 - this.z);
@@ -703,13 +788,13 @@
         }
 
         // 5. Interaktívne iskry sledujúce myš
-        class MouseSpark {
+        class _0xcrovoMouseSpark {
             constructor() {
                 this.reset();
             }
             reset() {
-                this.x = mouseX + (Math.random() - 0.5) * 50;
-                this.y = mouseY + (Math.random() - 0.5) * 50;
+                this.x = _0xcrovoMouseX + (Math.random() - 0.5) * 50;
+                this.y = _0xcrovoMouseY + (Math.random() - 0.5) * 50;
                 this.size = Math.random() * 4 + 1.5;
                 this.speedX = (Math.random() - 0.5) * 3;
                 this.speedY = (Math.random() - 0.5) * 3 - 1;
@@ -735,24 +820,24 @@
         }
 
         // Inicializácia objektov
-        const ravens = Array.from({ length: 2 }, () => new Raven());
-        const runes = Array.from({ length: 55 }, () => new RuneParticle());
-        const sparks = Array.from({ length: 25 }, () => new MouseSpark());
+        const _0xcrovoRavens = Array.from({ length: 2 }, () => new _0xcrovoRaven());
+        const _0xcrovoRunes = Array.from({ length: 55 }, () => new _0xcrovoRuneParticle());
+        const _0xcrovoSparks = Array.from({ length: 25 }, () => new _0xcrovoMouseSpark());
 
         // Animačná slučka
-        function animate() {
+        function _0xcrovoAnimate() {
             ctx.clearRect(0, 0, width, height);
 
-            drawValhallaAurora();
-            drawCyberGrid();
-            ravens.forEach(r => { r.update(); r.draw(); });
-            runes.forEach(rune => { rune.update(); rune.draw(); });
-            sparks.forEach(spark => { spark.update(); spark.draw(); });
+            _0xcrovoDrawValhallaAurora();
+            _0xcrovoDrawCyberGrid();
+            _0xcrovoRavens.forEach(r => { r.update(); r.draw(); });
+            _0xcrovoRunes.forEach(rune => { rune.update(); rune.draw(); });
+            _0xcrovoSparks.forEach(spark => { spark.update(); spark.draw(); });
 
-            requestAnimationFrame(animate);
+            requestAnimationFrame(_0xcrovoAnimate);
         }
 
-        animate();
+        _0xcrovoAnimate();
     </script>
 </body>
 </html>
