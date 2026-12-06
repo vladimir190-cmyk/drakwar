@@ -43,5 +43,4 @@ To run this project locally on your machine:
 * **Odkaz na repozitár:** [github.com/vladimir190-cmyk/drakwar.git](https://github.com/vladimir190-cmyk/drakwar.git)
 
 ```bash
-git clone [https://github.com/vladimir190-cmyk/drakwar.git](https://github.com/vladimir190-cmyk/drakwar.git)
-```
+git clone https://github.com/vladimir190-cmyk/drakwar.git```
