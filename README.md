@@ -40,4 +40,4 @@ To run this project locally on your machine:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/vladimir190-cmyk/drakwar.git
+   git clone [https://github.com/vladimir190-cmyk/drakwar.git](url)
