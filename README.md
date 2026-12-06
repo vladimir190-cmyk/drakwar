@@ -38,4 +38,10 @@ An immersive interactive web presentation bringing together Nordic-inspired aest
 
 To run this project locally on your machine:
 
-https://gemini.google.com/app/20705efb2d9722dd#:~:text=%60%60%60markdown%0A%23%23%23%20Klonovanie%20repozit%C3%A1ra%0A%0A*%20**Odkaz%20na%20repozit%C3%A1r%3A**%20%5Bgithub.com/vladimir190%2Dcmyk/drakwar.git%5D(https%3A//github.com/vladimir190%2Dcmyk/drakwar.git)%0A%0A%60%60%60bash%0Agit%20clone%20%5Bhttps%3A//github.com/vladimir190%2Dcmyk/drakwar.git%5D(https%3A//github.com/vladimir190%2Dcmyk/drakwar.git)
+### Klonovanie repozitára
+
+* **Odkaz na repozitár:** [github.com/vladimir190-cmyk/drakwar.git](https://github.com/vladimir190-cmyk/drakwar.git)
+
+```bash
+git clone [https://github.com/vladimir190-cmyk/drakwar.git](https://github.com/vladimir190-cmyk/drakwar.git)
+```
